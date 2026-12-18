@@ -1,0 +1,55 @@
+{
+  "ready": true,
+  "duration": 42.0,
+  "music": "/audio/music_warm.mp3",
+  "beds": {
+    "street": "/audio/bed_street.mp3",
+    "hall": "/audio/bed_hall.mp3",
+    "kitchen": "/audio/bed_kitchen.mp3",
+    "coffee": "/audio/bed_coffee.mp3"
+  },
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "narration": "/audio/narration_01.mp3",
+      "duration": 7.63,
+      "start": 0.0,
+      "end": 0.21
+    },
+    {
+      "id": "chapter-2",
+      "narration": "/audio/narration_02.mp3",
+      "duration": 5.5,
+      "start": 0.21,
+      "end": 0.37
+    },
+    {
+      "id": "chapter-3",
+      "narration": "/audio/narration_03.mp3",
+      "duration": 6.48,
+      "start": 0.37,
+      "end": 0.55
+    },
+    {
+      "id": "chapter-4",
+      "narration": "/audio/narration_04.mp3",
+      "duration": 5.26,
+      "start": 0.55,
+      "end": 0.71
+    },
+    {
+      "id": "chapter-5",
+      "narration": "/audio/narration_05.mp3",
+      "duration": 4.58,
+      "start": 0.71,
+      "end": 0.85
+    },
+    {
+      "id": "chapter-6",
+      "narration": "/audio/narration_06.mp3",
+      "duration": 6.36,
+      "start": 0.85,
+      "end": 1.0
+    }
+  ]
+}

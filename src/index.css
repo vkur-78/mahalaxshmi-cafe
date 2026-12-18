@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-leaf-deep: #14281d;
+  --color-leaf: #1a3324;
+  --color-leaf-mid: #274c37;
+  --color-cream: #faf6ee;
+  --color-cream-soft: #f2eae0;
+  --color-turmeric: #d99b26;
+  --color-terracotta: #b8502d;
+  --color-coffee: #261812;
+  --color-coffee-muted: #5c473c;
+  --color-gold: #b8934a;
+  --color-gold-light: #d4b475;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-coffee);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: rgba(217, 155, 38, 0.25);
+    color: #261812;
+  }
+}
+
+/* Editorial dotted leader for menu items */
+.menu-leader {
+  flex: 1 1 auto;
+  height: 1px;
+  margin: 0 0.75rem;
+  background-image: radial-gradient(circle, rgba(184, 147, 74, 0.55) 1px, transparent 1px);
+  background-size: 6px 1px;
+  background-repeat: repeat-x;
+  background-position: center;
+  min-width: 1.25rem;
+}
+
+/* Subtle horizontal scrollbar hiding for craft strip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
